@@ -1,0 +1,16 @@
+email-validator==2.4.0
+fakeredis==2.42.0
+fastapi==0.168.4
+fastembed==0.10.0
+httpx==0.29.0
+openai==3.74.1
+pydantic==2.14.4
+pydantic-settings==2.16.4
+pypdf==7.4.2
+pytest==9.2.0
+python-multipart==0.0.37
+qdrant-client==1.21.0
+redis==8.2.1
+SQLAlchemy==2.1.10
+tzdata==2026.6
+uvicorn==0.58.0
